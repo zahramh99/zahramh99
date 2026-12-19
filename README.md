@@ -1,22 +1,39 @@
-<h3 align="center">Hi 👋, I'm Zahra</h3>
-<h4 align="center">Computer Science graduate with research experience in AI and computer vision,LLMs. Currently applying these methods to biomedical data analysis and scientific visualization. My work spans deep learning for medical imaging, 3D reconstruction for biological structures, and developing tools for genomic data interpretation. I'm passionate about leveraging computational techniques to solve complex problems at the intersection of technology and life sciences. 
-Outside of my research i am studying 3D Animation. it's where I get to play with storytelling and interactive design. You can check out that side of my work in my Artstaition portfolio. 🎮✨</h4>
+<h1 align="center">Zahra Gharehmahmoodlee</h1>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=zahramh99&label=Profile%20views&color=0e75b6&style=flat" alt="zahramh99" /> </p>
-
-- 📝 I regularly write articles on [https://dev.to/zahramh99](https://dev.to/zahramh99)
-
-- 📫 How to reach me **zahramahmoodlee2012@gmail.com**
-
-### Blogs posts
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://dev.to/zahramh99" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="zahramh99" height="30" width="40" /></a>
-<a href="https://dribbble.com/zahralee" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/dribbble.svg" alt="zahralee" height="30" width="40" /></a>
-<a href="https://www.behance.net/zahralee1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/behance.svg" alt="zahralee1" height="30" width="40" /></a>
+<p align="center">
+  <b>AI Researcher</b> &nbsp;·&nbsp; <b>Artist + Designer</b> &nbsp;·&nbsp; <b>Master's Student</b>
 </p>
 
+<p align="center">
+  🏅 <b>Graduate Scholarship</b> · Université de Montréal<br>
+  🏅 <b>Research Scholarship</b> · <a href="https://labtns.ca/en/">TNS Lab</a>
+</p>
 
+<p align="center">
+  <a href="https://zahramh99.github.io"><b>🌐 View my portfolio → zahramh99.github.io</b></a>
+</p>
+
+---
+
+### 👋 Hi, I'm Zahra
+
+I'm an MSc student in Bioinformatics at the **Université de Montréal** and a Computer Science graduate (BSc, Amirkabir University of Technology). My work sits at the intersection of **artificial intelligence and the life sciences**: I build machine-learning methods for biomedical data, with an emphasis on models that are reliable and interpretable.
+
+My research experience spans **deep learning for medical imaging, neuroimaging, computer vision, large language models, retrieval-augmented generation, and multilingual NLP**. I'm especially interested in using computational techniques to understand complex clinical, neuroimaging, and biological data, from brain MRI classification to genomic data interpretation.
+
+Outside research, I'm an artist. I explore visual storytelling through **3D modeling, digital sculpting, and animation**, and I love the creative possibilities that appear where technology and art meet. You can see that side of my work on [ArtStation](https://www.artstation.com/lunebelue).
+
+📝 I also write articles on [dev.to/zahramh99](https://dev.to/zahramh99).
+
+### 📫 Connect with me
+
+<p>
+  <a href="mailto:zahramahmoodlee2012@gmail.com"><img src="https://img.shields.io/badge/Email-zahramahmoodlee2012%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/zahragharehmahmoodlee"><img src="https://img.shields.io/badge/LinkedIn-Zahra%20Gharehmahmoodlee-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.artstation.com/lunebelue"><img src="https://img.shields.io/badge/ArtStation-lunebelue-13AFF0?style=flat&logo=artstation&logoColor=white" alt="ArtStation"></a>
+  <a href="https://dev.to/zahramh99"><img src="https://img.shields.io/badge/DEV-zahramh99-0A0A0A?style=flat&logo=devdotto&logoColor=white" alt="DEV"></a>
+</p>
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=zahramh99&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
