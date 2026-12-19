@@ -5,11 +5,6 @@
 </p>
 
 <p align="center">
-  🏅 <b>Graduate Scholarship</b> · Université de Montréal<br>
-  🏅 <b>Research Scholarship</b> · <a href="https://labtns.ca/en/">TNS Lab</a>
-</p>
-
-<p align="center">
   <a href="https://zahramh99.github.io"><b>🌐 View my portfolio → zahramh99.github.io</b></a>
 </p>
 
