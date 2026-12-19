@@ -27,6 +27,9 @@ Outside research, I'm an artist. I explore visual storytelling through **3D mode
   <a href="https://www.linkedin.com/in/zahragharehmahmoodlee"><img src="https://img.shields.io/badge/LinkedIn-Zahra%20Gharehmahmoodlee-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.artstation.com/lunebelue"><img src="https://img.shields.io/badge/ArtStation-lunebelue-13AFF0?style=flat&logo=artstation&logoColor=white" alt="ArtStation"></a>
   <a href="https://dev.to/zahramh99"><img src="https://img.shields.io/badge/DEV-zahramh99-0A0A0A?style=flat&logo=devdotto&logoColor=white" alt="DEV"></a>
+    <a href="https://www.behance.net/zahralee1"><img src="https://img.shields.io/badge/Behance-zahralee1-1769FF?style=flat&logo=behance&logoColor=white" alt="Behance"></a>
+  <a href="https://dribbble.com/zahralee"><img src="https://img.shields.io/badge/Dribbble-zahralee-EA4C89?style=flat&logo=dribbble&logoColor=white" alt="Dribbble"></a>
+  <a href="https://dev.to/zahramh99"><img src="https://img.shields.io/badge/DEV-zahramh99-0A0A0A?style=flat&logo=devdotto&logoColor=white" alt="DEV"></a>
 </p>
 
 <p>
